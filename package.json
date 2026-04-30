@@ -1,0 +1,7 @@
+{
+  "name": "event-ingestion-api",
+  "version": "2.3.1",
+  "description": "Serverless event ingestion and analytics pipeline",
+  "private": true,
+  "license": "MIT"
+}
